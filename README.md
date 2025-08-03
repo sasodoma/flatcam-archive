@@ -1,0 +1,25 @@
+# FlatCAM Archive
+This repository contains all of the files that used to be available at https://bitbucket.org/jpcgt/flatcam/downloads/ , which now contains only the repository download. At the time of creation of this repository all of the files are still available at their original links so you can try and download them yourself if you don't trust me (which you probably shouldn't)
+Two files that were larger than 100 MB are available at the releases page.
+
+## List of download links:
+- [FlatCAM_beta_8.994_x86_installer.exe](https://bitbucket.org/jpcgt/flatcam/downloads/FlatCAM_beta_8.994_x86_installer.exe)
+- [FlatCAM_beta_8.994_x64_installer.exe](https://bitbucket.org/jpcgt/flatcam/downloads/FlatCAM_beta_8.994_x64_installer.exe)
+- [request_FlatCAM_beta_8.993_x64_installer.exe](https://bitbucket.org/jpcgt/flatcam/downloads/request_FlatCAM_beta_8.993_x64_installer.exe)
+- [request_FlatCAM_beta_8.993_x86_installer.exe](https://bitbucket.org/jpcgt/flatcam/downloads/request_FlatCAM_beta_8.993_x86_installer.exe)
+- [request_FlatCAM_beta_8.991_x64_installer.exe](https://bitbucket.org/jpcgt/flatcam/downloads/request_FlatCAM_beta_8.991_x64_installer.exe)
+- [request_FlatCAM_beta_8.991_x86_installer.exe](https://bitbucket.org/jpcgt/flatcam/downloads/request_FlatCAM_beta_8.991_x86_installer.exe)
+- [FlatCAM_beta_8.994_sources.zip](https://bitbucket.org/jpcgt/flatcam/downloads/FlatCAM_beta_8.994_sources.zip)
+- [FlatCAM_beta_8.993_sources.zip](https://bitbucket.org/jpcgt/flatcam/downloads/FlatCAM_beta_8.993_sources.zip)
+- [FlatCAM-8.5.zip](https://bitbucket.org/jpcgt/flatcam/downloads/FlatCAM-8.5.zip)
+- [FlatCAM-Win32-8.5-Install.exe](https://bitbucket.org/jpcgt/flatcam/downloads/FlatCAM-Win32-8.5-Install.exe)
+- [FlatCAM-8.4.1.zip](https://bitbucket.org/jpcgt/flatcam/downloads/FlatCAM-8.4.1.zip)
+- [FlatCAM-Win32-8.4-Install.exe](https://bitbucket.org/jpcgt/flatcam/downloads/FlatCAM-Win32-8.4-Install.exe)
+- [FlatCAM-8.3.zip](https://bitbucket.org/jpcgt/flatcam/downloads/FlatCAM-8.3.zip)
+- [FlatCAM-Win32-8.3-Install.exe](https://bitbucket.org/jpcgt/flatcam/downloads/FlatCAM-Win32-8.3-Install.exe)
+- [FlatCAM-8.2.zip](https://bitbucket.org/jpcgt/flatcam/downloads/FlatCAM-8.2.zip)
+- [FlatCAM-Win32-8.2-Install.exe](https://bitbucket.org/jpcgt/flatcam/downloads/FlatCAM-Win32-8.2-Install.exe)
+- [FlatCAM-8.1.zip](https://bitbucket.org/jpcgt/flatcam/downloads/FlatCAM-8.1.zip)
+- [FlatCAM-Win32-8.1-Install.exe](https://bitbucket.org/jpcgt/flatcam/downloads/FlatCAM-Win32-8.1-Install.exe)
+- [FlatCAM-8.zip](https://bitbucket.org/jpcgt/flatcam/downloads/FlatCAM-8.zip)
+- [FlatCAM-Win32-8.0-Install.exe](https://bitbucket.org/jpcgt/flatcam/downloads/FlatCAM-Win32-8.0-Install.exe)
